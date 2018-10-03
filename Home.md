@@ -9,6 +9,7 @@ Our raceRNA package consists of three programs:
 * miRNA finder()
 * repeat finder()
 * RNA with multiple MRE finder().
+
 Dedicated Wiki pages provide detailed information about how to use these programs, input file requirements and example files. 
 
 ## Licence
