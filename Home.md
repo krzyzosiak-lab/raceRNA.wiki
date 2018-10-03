@@ -6,9 +6,9 @@ The scripts have been used to produce supplementary data and figures presented i
 
 ## Content
 Our raceRNA package consists of three programs: 
-* miRNA finder()
-* repeat finder()
-* RNA with multiple MRE finder().
+* [miRNA finder](https://github.com/krzyzosiak-lab/raceRNA/wiki/How-to-use-miRNA-finder%3F)
+* [repeat finder](https://github.com/krzyzosiak-lab/raceRNA/wiki/How-to-use-repeat-finder%3F)
+* [RNA with multiple MRE finder](https://github.com/krzyzosiak-lab/raceRNA/wiki/How-to-use-RNA-with-multiple-MRE-finder%3F).
 
 Dedicated Wiki pages provide detailed information about how to use these programs, input file requirements and example files. 
 
