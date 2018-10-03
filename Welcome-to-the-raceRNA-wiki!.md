@@ -1,4 +1,3 @@
-# Welcome to the raceRNA wiki!
 Preface
 ===================
 The scripts in this package were written by Tomasz Witkos.
