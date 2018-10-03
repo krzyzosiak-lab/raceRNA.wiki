@@ -7,7 +7,7 @@ The scripts have been used to produce supplementary data and figures presented i
 
 Content
 ===================
-Our raceRNA package consists of three programs: miRNA finder, repeat finder and RNA with multiple MRE finder. Please see dedicated Wiki pages for detailed description of how to use these programs, input file requirements and example files. 
+Our raceRNA package consists of three programs: miRNA finder, repeat finder and RNA with multiple MRE finder. Dedicated Wiki pages provide detailed information about how to use these programs, input file requirements and example files. 
 
 Licence
 ===================
