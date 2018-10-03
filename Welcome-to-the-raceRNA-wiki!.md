@@ -3,6 +3,10 @@ Preface
 The scripts in this package were written by Tomasz Witkos.
 The scripts have been used to produce supplementary data and figures presented in: A Potential Role of Extended Simple Sequence Repeats in Competing Endogenous RNA Crosstalk. Witkos TM, Krzyzosiak WJ, Fiszer A and Koscianska E.
 
+Content
+===================
+Our raceRNA package consists of three programs: miRNA finder, repeat finder and RNA with multiple MRE finder. Please see dedicated Wiki pages for detailed description of how to use these programs, input file requirements and example files. 
+
 Licence
 ===================
 Feel free to use code for non-commercial purposes under the General Public Licence version 3. If you use the code in your own work, please cite us.
